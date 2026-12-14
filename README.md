@@ -6,7 +6,7 @@ This is a concept demo. Juniper & Rye is not a real business. The town, menu, pr
 
 ## View it
 
-Live demo: https://alexmercer-projects.github.io/juniper-rye-bakehouse/
+Live demo: https://alexmercerprojects.com/juniper-rye-bakehouse/
 
 Or open `docs/index.html` in a browser. There is no build step.
 
